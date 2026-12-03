@@ -4,7 +4,7 @@ Guidance for Claude (and other AI assistants) working in this repository.
 
 ## Project
 
-Capstone web app built with Next.js, focused on a polished, animated UI.
+**BesTea**: a coffee shop website built with Next.js as a capstone project, focused on a polished, animated UI. Planned sections: hero, menu, our story, visit us (location/hours/contact), footer.
 
 ## Stack
 
@@ -30,7 +30,7 @@ npm run lint    # lint the project
 app/          # routes, layouts, pages (App Router)
 components/   # reusable UI components
   ui/         # small primitives (buttons, cards)
-  sections/   # page sections (hero, features, footer)
+  sections/   # page sections (hero, menu, story, visit, footer)
 lib/          # helpers and utilities
 public/       # static assets
 ```
